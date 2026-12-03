@@ -254,3 +254,4 @@ console.log(refundType(5, true, false)); //no ref
 console.log(refundType(14, false, true)); //50
 console.log(refundType(30, false, true)); //no ref
 
+test
